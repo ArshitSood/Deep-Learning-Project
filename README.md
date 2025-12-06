@@ -18,7 +18,7 @@ Fine-grained image classification across **100 butterfly and moth species** usin
 ## Dataset
 
 This project uses the **Butterfly & Moths Image Classification (100 Species)** dataset from Kaggle:  
-🔗 https://www.kaggle.com/datasets/gpiosenka/butterfly-images
+🔗 https://www.kaggle.com/datasets/gpiosenka/butterfly-images40-species
 
 Download and place it as:
 butterfly-vit/
@@ -31,6 +31,7 @@ test/
 ---
 
 ## Repository Structure
+```text
 butterfly-vit/
 │
 ├─ src/
@@ -50,7 +51,7 @@ butterfly-vit/
 ├─ requirements.txt
 ├─ README.md
 └─ .gitignore
-
+```
 
 ---
 
