@@ -1,0 +1,19 @@
+# Ignore dataset
+data/
+dataset/
+*.zip
+*.jpg
+*.png
+
+# Ignore virtual environment
+.venv/
+env/
+venv/
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+# Ignore model checkpoints if large
+*.pth
+*.pt
